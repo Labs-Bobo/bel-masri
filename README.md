@@ -4,9 +4,8 @@ An app for speaking Egyptian Arabic, on iPhone and Android. There's no app code 
 
 *Bel masri* means "in Egyptian". The course teaches the everyday Arabic of Cairo, and leaves Modern Standard Arabic to other apps.
 
-| | |
-|---|---|
 | Level | A1, for beginners |
+|---|---|
 | Audio | On every word and sentence |
 | Spelling | Latin letters with the Arabic script beside them |
 | iPhone and iPad | [App Store](https://apps.apple.com/us/app/bel-masri-egyptian-arabic/id6817882042) |
