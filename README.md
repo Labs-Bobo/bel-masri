@@ -10,7 +10,8 @@ An app for speaking Egyptian Arabic, on iPhone and Android. There's no app code 
 | Spelling | Latin letters with the Arabic script beside them |
 | iPhone and iPad | [App Store](https://apps.apple.com/us/app/bel-masri-egyptian-arabic/id6817882042) |
 | Android | [Google Play](https://play.google.com/store/apps/details?id=com.belmasri.app) |
-| Price | Free to try, then a Pro subscription. See [belmasri.com](https://belmasri.com) for the current price. |
+| Price | Free to try, then a Pro subscription. Current prices are on the [facts page](https://belmasri.com/about). |
+| Lesson and word counts | [Facts page](https://belmasri.com/about) |
 | Help | [Support page](https://belmasri.com/support) or contact@bobolabs.fi |
 
 ## Is it for you?
